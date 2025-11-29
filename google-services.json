@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "530451465936",
+    "project_id": "trivia-b5307",
+    "storage_bucket": "trivia-b5307.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:530451465936:android:84a0e71aea2027f8dac0d5",
+        "android_client_info": {
+          "package_name": "com.its411.Trivia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyuptAKQ2UhEDLfKtQgYJ8WQX-0bqQtEc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
